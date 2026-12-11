@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("server-report-generator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e25cb07eab4001f79192c82369355a3102574660")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+541f6c39c34329a31fd4ca51de0b90f559ead96f")]
 [assembly: System.Reflection.AssemblyProductAttribute("server-report-generator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("server-report-generator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
